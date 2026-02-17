@@ -1,16 +1,21 @@
-## Hi there 👋
+# Mehedi Hasan Tusher
 
-<!--
-**TusherBhai/TusherBhai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring SOC Analyst and cybersecurity enthusiast focused on threat detection, log analysis, and defensive security operations.
 
-Here are some ideas to get you started:
+## 🔐 Core Skills
+- Security monitoring & alert triage
+- Network traffic analysis (Wireshark)
+- Log analysis (Firewall, DNS, Proxy)
+- Phishing investigation
+- Linux & networking fundamentals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📜 Certifications
+- TryHackMe SOC Level 1
+- TryHackMe Jr Penetration Tester
+- TryHackMe Web Fundamentals
+
+## 🎯 Focus Areas
+Blue Team | SOC Operations | Incident Detection
+
+🌐 Portfolio: https://tusherinsight.com  
+🔗 LinkedIn: https://www.linkedin.com/in/tusherbhai
